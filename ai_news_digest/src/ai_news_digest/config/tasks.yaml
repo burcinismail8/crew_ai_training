@@ -1,0 +1,23 @@
+search_news_task:
+  description: >
+    Search for 5 recent and trustworthy news articles related to the topic: {topic}.
+    For each article, return the title, URL, and a one-sentence summary of its content.
+  expected_output: >
+    A list of 5 articles in JSON format:
+    [{"title": "...", "url": "...", "summary": "..."}]
+
+summarize_news_task:
+  description: >
+    Take the list of news articles and rewrite the summaries to be 1–2 clear, human-readable sentences.
+    Keep the title and URL unchanged. Focus on clarity and accuracy.
+  expected_output: >
+    A list of 5 summarized articles in this format:
+    [{"title": "...", "url": "...", "summary": "..."}]
+
+format_output_task:
+  description: >
+    Format the summarized news articles into a valid JSON array.
+    Do not include code or explanation—just return the pure JSON list.
+  expected_output: >
+    A JSON array like:
+    [{"title": "...", "url": "...", "summary": "..."}]
